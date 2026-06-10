@@ -1,0 +1,1 @@
+package com.firstclub.event; public class SubscriptionCreatedEvent {}

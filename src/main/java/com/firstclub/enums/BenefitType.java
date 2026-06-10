@@ -1,0 +1,1 @@
+package com.firstclub.enums; public enum BenefitType { VALUE }

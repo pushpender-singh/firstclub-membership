@@ -1,0 +1,1 @@
+package com.firstclub.rule; public class OrderCountRule {}
